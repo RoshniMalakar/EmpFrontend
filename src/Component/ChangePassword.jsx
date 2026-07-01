@@ -30,7 +30,7 @@ function ChangePassword() {
       );
 
       alert(response.data.message);
-      navigate("/");
+      navigate("/employee");
     } catch (error) {
       alert(error.response?.data?.message);
     }

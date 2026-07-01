@@ -40,7 +40,7 @@ function UpdateEmployee() {
         employee,
       );
       alert("Employee Updated Successfully");
-      navigate("/");
+      navigate("/employee");
     } catch (err) {
       console.log(err.message);
     }

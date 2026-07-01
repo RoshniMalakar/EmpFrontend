@@ -32,7 +32,7 @@ function Addemp() {
       );
       console.log(response.data);
       if (response.data.success) {
-        Navigate("/");
+        Navigate("/employee");
       } else {
         alert("ID already exist");
       }

@@ -10,17 +10,25 @@ import ChangePassword from "./Component/ChangePassword";
 import AdminPanel from "./Component/AdminPanel";
 import AdminLogin from "./Component/AdminLogin";
 import ProtectedRoute from "./Component/ProtectedRoute";
+import CompanySignup from "./Component/CompanySignup";
+import { useLocation } from "react-router-dom";
+import CompanyLogin from "./Component/CompanyLogin";
 
 function App() {
   const [theme, setTheme] = useState("light");
   const changetheme = () => {
     setTheme(theme === "light" ? "dark" : "light");
   };
+  const location = useLocation();
   return (
     <div className={`app ${theme}`}>
-      <Navbar changetheme={changetheme} />
+      {location.pathname !== "/" && location.pathname !== "/login" && (
+        <Navbar changetheme={changetheme} />
+      )}
       <Routes>
-        <Route path="/" element={<Employee />} />
+        <Route path="/" element={<CompanySignup />} />
+        <Route path="/login" element={<CompanyLogin />} />
+        <Route path="/employee" element={<Employee />} />
         <Route path="/addemployee" element={<Addemp />} />
         <Route path="/admin/login" element={<AdminLogin />} />
         <Route

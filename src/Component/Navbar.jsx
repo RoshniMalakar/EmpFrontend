@@ -6,7 +6,7 @@ function Navbar({ changetheme }) {
   return (
     <div className="navbar">
       <div>
-        <Link to="/" className="link">
+        <Link to="/employee" className="link">
           Employee Detail
         </Link>
       </div>
