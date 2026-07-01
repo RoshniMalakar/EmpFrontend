@@ -1,0 +1,94 @@
+.employee .detail {
+  padding: 5px 20px;
+}
+.employee .head {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+}
+.employee .head .search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  border: 2px solid black;
+  padding: 5px;
+}
+.employee .head .search input {
+  border: none;
+  font-size: 16px;
+}
+.employee .head .search select {
+  background-color: white;
+  color: black;
+  padding: 2px;
+  /* border-radius: 10px; */
+  border: 1px solid black;
+}
+.employee .head .search input:focus {
+  outline: none;
+}
+.dark .employee .head .search i {
+  color: black;
+}
+.dark .employee .head .search {
+  border: 2px solid white;
+}
+.employee .head .add {
+  border: 2px solid blue;
+  color: blue;
+  padding: 0px 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.employee table {
+  width: 100%;
+  border: 0.5px solid black;
+}
+.employee table thead tr th {
+  background-color: rgb(197, 197, 197);
+  border: 0.5px solid black;
+  padding: 5px;
+}
+.employee table tbody tr td {
+  border: 0.5px solid black;
+  padding: 5px;
+}
+.dark .employee table {
+  border: 0.5px solid white;
+}
+.dark .employee table thead tr th {
+  color: black;
+  border: 0.5px solid white;
+}
+.dark .employee table tbody tr td {
+  border: 0.5px solid white;
+}
+.employee .detail .update {
+  background-color: rgb(35, 203, 209);
+  padding: 2px 5px;
+  border: 1px solid black;
+}
+.employee .detail .delete {
+  background-color: red;
+  padding: 2px 5px;
+  border: 1px solid black;
+  color: white;
+}
+.employee .download{
+  display: flex;
+  justify-content: end;
+  padding: 0px 25px;
+  margin-bottom: -30px;
+}
+.employee .download button{
+  padding:2px 5px;
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 4px;
+}
+.employee .download button:active{
+  background-color: black;
+  color: white;
+}

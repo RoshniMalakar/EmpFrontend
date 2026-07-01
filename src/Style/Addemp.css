@@ -1,0 +1,55 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.add-student {
+  height: 90vh;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.add-student form {
+  width: 300px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: left;
+  gap: 8px;
+  box-shadow: 0px 0px 10px gray;
+  padding: 10px;
+}
+.add-student form input {
+  padding: 2px;
+  background: none;
+  border: 2px solid grey;
+  transition: 1s;
+}
+.dark .add-student form input {
+  border: 2px solid white;
+  color: white;
+}
+.dark .add-student form input::placeholder {
+  color: white;
+}
+.add-student form select {
+  background: none;
+  transition: 1s;
+}
+.dark .add-student form select {
+  color: white;
+  background-color: black;
+  border: 2px solid white;
+}
+.add-student form h2 {
+  grid-column: span 2;
+  text-align: center;
+  text-decoration: underline;
+  color: blue;
+}
+.add-student form button {
+  grid-column: span 2;
+  background-color: rgb(15, 46, 221);
+  color: white;
+  border: none;
+  padding: 5px;
+}
